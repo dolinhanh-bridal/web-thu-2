@@ -810,7 +810,7 @@ setLang(saved);
     <button class="pop-dong" id="popDong" type="button" aria-label="Đóng">×</button>
     <span class="eyebrow">Buổi thử riêng</span>
     <h2 class="h-cap" style="margin-top:12px">Đặt lịch thử váy riêng</h2>
-    <p style="margin-top:14px;font-size:14px">Để lại vài dòng rồi nhắn Zalo cho Dolinhanh để giữ lịch. Tích ô bên dưới để nhận luôn bảng giá.</p>
+    <p style="margin-top:14px;font-size:14px">Để lại vài dòng, Dolinhanh sẽ giữ lịch cho quý khách. Tích ô bên dưới để nhận luôn bảng giá.</p>
     <p class="pop-qua"><strong>Quà tặng khi đặt lịch:</strong> ebook The Bride’s Dress Guide &amp; thiệp cưới online — miễn phí.</p>
 
     <form class="pop-form" id="fmPop" novalidate>
@@ -842,20 +842,16 @@ setLang(saved);
     </form>
 
     <div class="pop-xong" id="popXong">
-      <style>.pop-buoc{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#9B6B5F;font-weight:600}.pop-cta{display:block !important;width:100%;text-align:center;margin-top:16px !important;padding:16px 14px !important;font-size:14px;letter-spacing:.06em;font-weight:600;border-color:#9B6B5F !important;background:#9B6B5F !important;color:#fff !important}.pop-cta:hover{background:#86594F !important}.pop-goi{margin-top:10px;font-size:14px;line-height:1.6}.pop-phu{margin-top:14px}.pop:has(.pop-xong.hien)>p{display:none}</style>
-      <p class="pop-buoc" data-en="Last step" data-zh="最后一步">Bước cuối</p>
-      <p class="say" style="max-width:30ch;margin-top:8px" data-en="Send us a WhatsApp so we can hold your fitting" data-zh="请发 Zalo 给我们，以保留您的试纱时间">Nhắn Zalo cho Dolinhanh để giữ lịch của nàng</p>
-      <p class="pop-goi chi-viet"><b>Tin đặt lịch đã copy sẵn</b> — bấm nút dưới, dán vào Zalo rồi gửi là xong.<br><i>Chưa nhắn Zalo thì lịch chưa được giữ.</i></p>
-      <p class="pop-goi chi-ngoai" data-en="Your booking message is ready — tap the button and press Send. Your fitting is held once we receive it." data-zh="预约信息已备好——点击按钮并发送即可。">Your booking message is ready — tap the button and press Send. Your fitting is held once we receive it.</p>
-      <a class="btn chi-viet pop-cta" id="p-zalo" href="https://zalo.me/0359950588" target="_blank" rel="noopener">Nhắn Zalo giữ lịch<br><span style="white-space:nowrap">035 995 0588</span></a>
-      <a class="btn chi-ngoai pop-cta" id="p-wa" href="https://wa.me/84359950588" target="_blank" rel="noopener" data-en="Send WhatsApp to confirm" data-zh="发送 WhatsApp 确认">Send WhatsApp to confirm</a>
+      <style>.pop-loi{margin-top:12px;font-size:15px;line-height:1.75}.pop-loi a{white-space:nowrap;color:#9B6B5F;font-weight:600;text-decoration:underline;text-underline-offset:3px}.pop-phu{margin-top:18px}.pop:has(.pop-xong.hien)>p{display:none}</style>
+      <p class="say" style="max-width:30ch" data-en="Thank you for booking with Dolinhanh 💕" data-zh="感谢您预约 Dolinhanh 💕">Cảm ơn quý khách đã đặt lịch với Dolinhanh 💕</p>
+      <p class="pop-loi"><span class="chi-viet" data-en="Kindly send us a quick message so we can hold your fitting:" data-zh="请给我们发个消息，以便为您保留试纱时间：">Quý khách vui lòng nhắn lại để Dolinhanh giữ lịch cho mình nhé:</span><span class="chi-ngoai" data-en="Kindly send us a quick message so we can hold your fitting:" data-zh="请给我们发个消息，以便为您保留试纱时间：">Quý khách vui lòng nhắn lại để Dolinhanh giữ lịch cho mình nhé:</span> <a class="chi-viet" id="p-zalo" href="https://zalo.me/0359950588" target="_blank" rel="noopener" data-en="Zalo here" data-zh="Zalo 点此">nhắn Zalo tại đây</a><span class="chi-viet" data-en=" or " data-zh=" 或 "> hoặc </span><a id="p-wa" href="https://wa.me/84359950588" target="_blank" rel="noopener" data-en="WhatsApp here" data-zh="WhatsApp 点此">WhatsApp tại đây</a>.</p>
       <div class="nut-hang pop-phu">
         <a class="btn chi-viet" id="p-gia" href="https://dolinhanhbridal.com/bao-gia-v2.html" target="_blank" rel="noopener" style="margin-top:0" hidden>Xem bảng giá</a>
         <a class="btn chi-ngoai" id="p-gia-ngoai" href="bo-suu-tap.html" target="_blank" rel="noopener" style="margin-top:0" hidden>Xem giá từng mẫu váy</a>
       </div>
       <div class="pop-qua-xong">
         <span class="eyebrow">Quà tặng cô dâu</span>
-        <p>Trong lúc chờ Dolinhanh nhắn lại, nàng nhận luôn hai món quà miễn phí:</p>
+        <p>Trong lúc chờ Dolinhanh nhắn lại, quý khách nhận luôn hai món quà miễn phí:</p>
         <div class="nut-hang">
           <a class="btn chinh" id="p-qua-ebook" href="https://dolinhanhbridal.com/dress-guide-landing.html" target="_blank" rel="noopener" style="margin-top:0">Đọc ebook Dress Guide</a>
           <a class="btn" id="p-qua-thiep" href="https://script.google.com/macros/s/AKfycbwVWHJMBZFw6XX7t2Haqs9AT1UTgPmdKUHLzm69Si_h7-ylKNd7HsfcwUQeI4AL-uiLVw/exec" target="_blank" rel="noopener" style="margin-top:0">Làm thiệp cưới online</a>
