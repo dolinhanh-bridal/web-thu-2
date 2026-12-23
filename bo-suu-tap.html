@@ -1737,7 +1737,7 @@ src="https://www.facebook.com/tr?id=1358640082651240&ev=PageView&noscript=1"
           <div class="sl-khung">
             <div class="sl" data-img="anh/vay/ms159/01.jpg"></div>
           </div>
-          <figcaption><span class="kind" data-en="Dolinhanh Bridal Atelier" data-zh="Dolinhanh Bridal Atelier">Dolinhanh Bridal Atelier</span><span class="nm">MS 159</span><span class="de" data-en="Sparkle tulle, A-line" data-zh="闪粉薄纱，A字型">Voan lấp lánh, dáng chữ A</span><span class="gia">US$1,480</span></figcaption>
+          <figcaption><span class="kind" data-en="Dolinhanh Bridal Atelier" data-zh="Dolinhanh Bridal Atelier">Dolinhanh Bridal Atelier</span><span class="nm">MS 159</span><span class="de" data-en="Sparkle tulle, A-line" data-zh="闪粉薄纱，A字型">Voan lấp lánh, dáng chữ A</span><span class="gia">US$1,880</span></figcaption>
         </figure>
         <figure data-dang="ballgown" data-mood="editorial" data-coso="hcm">
           <div class="sl-khung">
@@ -3064,17 +3064,6 @@ src="https://www.facebook.com/tr?id=1358640082651240&ev=PageView&noscript=1"
             <div class="sl" data-img="anh/vay/ms564/01.jpg?v=1"></div>
           </div>
           <figcaption><span class="kind" data-en="Dolinhanh Bridal Atelier" data-zh="Dolinhanh Bridal Atelier">Dolinhanh Bridal Atelier</span><span class="nm">MS 564</span><span class="de" data-en="Guipure lace mermaid, tulle train" data-zh="水溶蕾丝鱼尾婚纱，薄纱拖尾">Ren móc đuôi cá, voan sau</span><span class="gia">US$1,280</span></figcaption>
-        </figure>
-        <figure data-dang="ballgown" data-mood="romantic" data-coso="hcm">
-          <div class="sl-khung">
-            <div class="sl" data-img="anh/vay/ms565/01.jpg?v=1"></div>
-            <div class="sl sl-clip" data-img="anh/vay/ms565/clip.jpg" data-clip="anh/vay/ms565/clip.mp4"></div>
-          </div>
-          <div class="sl-cham">
-            <button type="button" aria-label="Ảnh 1" aria-current="true"></button>
-            <button type="button" class="cham-clip" aria-label="Clip"></button>
-          </div>
-          <figcaption><span class="kind" data-en="Dolinhanh Bridal Atelier" data-zh="Dolinhanh Bridal Atelier">Dolinhanh Bridal Atelier</span><span class="nm">MS 565</span><span class="de" data-en="Rose lace sweetheart ballgown" data-zh="玫瑰蕾丝心形领大蓬裙">Cúp hồng ren lá, bồng xoè</span><span class="gia">US$1,480</span></figcaption>
         </figure>
         <figure data-dang="ballgown" data-mood="romantic" data-coso="hn">
           <div class="sl-khung">
@@ -4806,6 +4795,7 @@ setLang(saved);
 
   /* link gửi khách: bo-suu-tap.html?modest=1 → mở sẵn lọc váy kín đáo, tay dài · cổ cao (14/10/2026) */
   if(new URLSearchParams(location.search).get('modest')){ const bk=document.querySelector('.vl-nhom button[data-loai="kin"][data-v="1"]'); if(bk) bk.click(); }
+  if(new URLSearchParams(location.search).get('dang')){ const bd=document.querySelector('.vl-nhom button[data-loai="dang"][data-v="'+new URLSearchParams(location.search).get('dang')+'"]'); if(bd){ bd.click(); const tc=document.getElementById('vlTatCa'); if(tc) tc.click(); setTimeout(()=>{ const g=document.getElementById('vlGrid'); if(g) scrollTo(0,g.getBoundingClientRect().top+scrollY-100); },700); } } /* link gửi khách: bo-suu-tap.html?dang=mini — lọc + hiện hết + cuộn tới váy */
 
   /* 31/10/2026 chị Linh: dưới mỗi váy (CHỈ vietnamweddinggown) dòng hỏi thêm thông tin → WhatsApp kèm mã váy */
   G.querySelectorAll("figure").forEach(function(f){
